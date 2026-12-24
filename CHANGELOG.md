@@ -6,6 +6,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Changed
+- CI also tests the newest Python and dependency versions every week.
+
 ## [0.1.3] - 2026-11-23
 
 First PyPI release since 0.1.1: the 0.1.2 tag made a GitHub release, but its
